@@ -1,4 +1,5 @@
 ## 2018-01
+- [https://research.fb.com/wp-content/uploads/2017/12/hpca-2018-facebook.pdf](https://github.com/domarps/papers-i-read/blob/master/fb_AML.md) [[AML](https://research.fb.com/wp-content/uploads/2017/12/hpca-2018-facebook.pdf)]
 - [Fine-tuned Language Models for Text Classification](https://github.com/domarps/papers-i-read/blob/master/fitLAM.md) [[arXiv](https://arxiv.org/abs/1801.06146)]
 ## 2017-12
 - [What’s your ML test score? A rubric for ML production systems](https://github.com/domarps/papers-i-read/blob/master/ml-test-score.md) [[Google Research](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45742.pdf)]
